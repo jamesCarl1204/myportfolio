@@ -5,10 +5,9 @@ export const profile = {
   location: 'MANILA, PH',
   status: 'Available for Internship',
   bio: `Hi, I'm Carlo, a Computer Science student and Full-Stack Developer.
-    I build web applications using React, JavaScript, Node.js, Express,
-    and MySQL. I enjoy developing user-friendly interfaces, building
-    backend functionality, and connecting both sides to create practical
-    solutions to real-world needs.`,
+    I create web applications using React, JavaScript, Node.js, Express,
+    and MySQL. I enjoy building useful features, designing straightforward
+    user experiences, and turning ideas into working applications.`,
   email: 'jamesmagsipc887@gmail.com',
   github: 'https://github.com/jamesCarl1204',
   facebook: 'https://facebook.com/carloj.magsipoc.7/',
@@ -22,7 +21,7 @@ export const projects = [
   {
     category: 'School Project',
     title: 'QR Code-Based Attendance System',
-    description: 'A web-based attendance management system that uses session-based QR codes to record student attendance. It provides dedicated portals for administrators, teachers, and students, with attendance records and parent email notifications.',
+    description: 'A school attendance platform with separate Admin, Teacher, and Student portals. Key features include QR code scanning for student entry and exit, attendance monitoring and records, parent email notifications, announcements, and an AI-powered Class Attendance Assistant chatbot.',
     url: 'https://rmc-attendance-system.vercel.app/',
     liveUrl: 'https://rmc-attendance-system.vercel.app/',
     repoUrl: 'https://github.com/jamesCarl1204/QrCode-based-attendance-system',
@@ -33,7 +32,7 @@ export const projects = [
   {
     category: 'Online Assessment Project',
     title: 'AssessWatch',
-    description: 'An online assessment and remote interview monitoring project that organizes browser activity signals—such as tab changes, loss of focus, and paste events—for instructor review. The signals provide context for review and are not treated as automatic proof of misconduct. The complete monitoring workflow is still in development.',
+    description: 'An online assessment and remote interview monitoring system designed for teachers. It provides a teacher dashboard, student roster, and activity timeline to review events such as tab changes, loss of window focus, and paste activity. Monitoring signals are presented for instructor review, not as automatic proof of misconduct.',
     url: 'https://github.com/jamesCarl1204/Assess-Watch',
     repoUrl: 'https://github.com/jamesCarl1204/Assess-Watch',
     laptopImage: '/projects/image.png',
@@ -43,7 +42,7 @@ export const projects = [
   {
     category: 'Parish Information System',
     title: 'OLAP – Parish Information Management System',
-    description: 'A parish information management system for Our Lady of the Airways Parish. The current project focuses on the frontend experience, including public information pages, service details, staff login, and certificate request interfaces. Backend APIs, database integration, and authentication are planned for the next development phase.',
+    description: 'A parish information system for Our Lady of the Airways Parish. It is being designed to provide parish information, service details, certificate requests, and appointment inquiries for parishioners, alongside a staff portal for handling parish records and requests. Request tracking, record management, notifications, and reporting are part of the planned system features.',
     url: 'https://github.com/jamesCarl1204/OLAP',
     repoUrl: 'https://github.com/jamesCarl1204/OLAP',
     laptopImage: '/projects/project-3-laptop.png',
