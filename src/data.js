@@ -21,7 +21,7 @@ export const projects = [
   {
     category: 'School Project',
     title: 'QR Code-Based Attendance System',
-    description: 'A school attendance platform with separate Admin, Teacher, and Student portals. Key features include QR code scanning for student entry and exit, attendance monitoring and records, parent email notifications, announcements, and an AI-powered Class Attendance Assistant chatbot.',
+    description: 'A web-based attendance management system that uses session-based QR codes to record student attendance. It provides dedicated portals for administrators, teachers, and students, with attendance records and parent email notifications.',
     url: 'https://rmc-attendance-system.vercel.app/',
     liveUrl: 'https://rmc-attendance-system.vercel.app/',
     repoUrl: 'https://github.com/jamesCarl1204/QrCode-based-attendance-system',
