@@ -47,6 +47,6 @@ export const projects = [
     repoUrl: 'https://github.com/jamesCarl1204/OLAP',
     laptopImage: '/projects/project-3-laptop.png',
     phoneImage: '/projects/project-3-phone.png',
-    tech: ['React', 'Vite', 'JavaScript', 'CSS Modules'],
+    tech: ['react', 'node.js', 'express', 'mysql'],
   },
 ]
