@@ -4,10 +4,11 @@ export const profile = {
   role: 'Full-Stack Developer',
   location: 'MANILA, PH',
   status: 'Available for Internship',
-  bio: `Hi, I'm Carlo, a Computer Science student and aspiring full-stack developer.
-    I build practical web applications with React, JavaScript, Node.js, Express,
-    and MySQL. I enjoy creating clean user interfaces, connecting applications
-    to backend services, and turning real-world needs into useful digital solutions.`,
+  bio: `Hi, I'm Carlo, a Computer Science student and Full-Stack Developer.
+    I build web applications using React, JavaScript, Node.js, Express,
+    and MySQL. I enjoy developing user-friendly interfaces, building
+    backend functionality, and connecting both sides to create practical
+    solutions to real-world needs.`,
   email: 'jamesmagsipc887@gmail.com',
   github: 'https://github.com/jamesCarl1204',
   facebook: 'https://facebook.com/carloj.magsipoc.7/',
