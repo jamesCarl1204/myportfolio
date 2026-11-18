@@ -60,12 +60,16 @@ export default function Projects({ now }) {
           </div>
 
           <div className={styles.actions}>
-            <a href="https://rmc-attendance-system.vercel.app/" className={styles.primaryBtn}>
-              <span>Live Demo</span><ExternalLink className={styles.icon14} />
-            </a>
-            <a href="#" className={styles.secondaryBtn}>
-              <Github className={styles.icon14} /><span>Repository</span>
-            </a>
+            {p.liveUrl && (
+              <a href={p.liveUrl} target="_blank" rel="noreferrer" className={styles.primaryBtn}>
+                <span>Live Demo</span><ExternalLink className={styles.icon14} />
+              </a>
+            )}
+            {p.repoUrl && (
+              <a href={p.repoUrl} target="_blank" rel="noreferrer" className={styles.secondaryBtn}>
+                <Github className={styles.icon14} /><span>Repository</span>
+              </a>
+            )}
           </div>
         </div>
 
