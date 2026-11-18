@@ -81,7 +81,7 @@ export default function Profile() {
               </div>
               <span className={styles.fast}>Fast Response</span>
             </div>
-            <p className={styles.blurb}>Open for freelance projects. Message me anytime.</p>
+            <p className={styles.blurb}>Open to internship opportunities and collaboration. Feel free to reach out.</p>
             <div className={styles.links}>
               <a href={`mailto:${profile.email}`} className={styles.link}>
                 <span className={styles.linkLabel}><Mail className={styles.linkIcon} />{profile.email}</span>
