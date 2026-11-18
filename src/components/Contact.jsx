@@ -9,7 +9,7 @@ export default function Contact() {
         <div className={styles.inner}>
           <span className={styles.eyebrow}>Let's build something extraordinary</span>
           <h2 className={styles.heading}>Have a project in mind?</h2>
-          <p className={styles.text}>Open for freelance projects: websites, web apps, and more.</p>
+          <p className={styles.text}>Interested in internship opportunities and building useful web applications with a team.</p>
           <div className={styles.buttons}>
             <a href={`mailto:${profile.email}`} className={styles.primary}>
               <Mail className={styles.icon} /> Start a Conversation
