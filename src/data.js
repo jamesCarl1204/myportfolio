@@ -9,9 +9,9 @@ export const profile = {
     I enjoy turning ideas into practical digital experiences through
     thoughtful design and problem-solving.`,
   email: 'jamesmagsipc887@gmail.com',
-  github: 'https://github.com',
-  facebook: 'https://facebook.com',
-  tiktok: 'https://tiktok.com',
+  github: 'https://github.com/jamesCarl1204',
+  facebook: 'https://facebook.com/carloj.magsipoc.7/',
+  tiktok: 'https://tiktok.com/@carl88120',
 }
 
 export const stack = ['HTML', 'CSS', 'JavaScript', 'React', 'Node.js', 'Express', 'Mysql']
@@ -33,7 +33,7 @@ export const projects = [
     category: 'ONLINE TOOLS',
     title: 'ASSESS WATCH',
     description: 'AssessWatch is a web platform for monitoring browser activity during online assessments and work sessions. Participants join through a Chrome extension with a session code, and proctors see tab switches, focus loss, copy/paste activity, and AI-site visits live on a dashboard.',
-    laptopImage: '/projects/project-2-laptop.png',
+    laptopImage: '/projects/image.png',
     phoneImage: '/projects/project-2-phone.png',
     tech: ['WebAssembly', 'Monaco Editor', 'Rust', 'Docker', 'Node.js'],
   },
