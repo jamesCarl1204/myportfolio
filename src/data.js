@@ -37,7 +37,7 @@ export const projects = [
     repoUrl: 'https://github.com/jamesCarl1204/Assess-Watch',
     laptopImage: '/projects/image.png',
     phoneImage: '/projects/project-2-phone.png',
-    tech: ['WebAssembly', 'Monaco Editor', 'Rust', 'Docker', 'Node.js'],
+    tech: ['react', 'node.js', 'express', 'mysql'],
   },
   {
     category: 'Parish Information System',
