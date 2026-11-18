@@ -1,7 +1,7 @@
 // Edit your information and featured projects here.
 export const profile = {
   name: 'Carlo James T. Magsipoc',
-  role: 'Aspiring Full-Stack Developer',
+  role: 'Full-Stack Developer',
   location: 'MANILA, PH',
   status: 'Available for Internship',
   bio: `Hi, I'm Carlo, a Computer Science student and aspiring full-stack developer.
